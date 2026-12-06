@@ -21,56 +21,180 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,300;0,400;0,600;1,400;1,600&amp;display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&amp;display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=20261010" />
+    <link rel="stylesheet" href="styles.css?v=20261206" />
   </head>
   <body>
-    <main>
-      <header class="profile">
-        <h1>Chun Song 「宋春」</h1>
-        <div class="profile-grid">
-          <aside class="profile-side" aria-label="Profile photo and links">
-            <img
-              class="profile-photo"
-              src="assets/chun-song-profile.jpg"
-              alt="Portrait of Chun Song"
-              width="606"
-              height="792"
-            />
-            <p class="profile-links">
-              | <a href="assets/Chun-Song-CV.pdf?v=20261010b" target="_blank" rel="noopener">CV</a> |
-              <a href="mailto:csong945@connect.hkust-gz.edu.cn">Email</a> |
-              <a href="https://scholar.google.com/citations?user=EUfFT6oAAAAJ&amp;hl=zh-CN&amp;oi=sra" target="_blank" rel="noopener" aria-label="Google Scholar profile">Google Scholar</a> |<br />
-              | <a href="https://github.com/Shyr0796" target="_blank" rel="noopener">GitHub</a> |
-              <a href="https://hk.linkedin.com/in/chun-song-52a032318" target="_blank" rel="noopener">LinkedIn</a> |
-            </p>
-          </aside>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <div class="site-header-inner">
+        <a class="wordmark" href="./">Chun Song</a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="#about">About</a>
+          <a href="#research">Research</a>
+          <a href="#notes">Notes</a>
+          <a href="#news">News</a>
+          <a class="nav-cv" href="assets/Chun-Song-CV.pdf?v=20261010b">CV</a>
+        </nav>
+      </div>
+    </header>
 
-          <div class="bio">
-            <p>
-              I am a fully funded Ph.D. student in Urban Governance and Design at
-              <a href="https://www.hkust-gz.edu.cn/" target="_blank" rel="noopener">The Hong Kong University of Science and Technology (Guangzhou)</a>
-              since Fall 2025, advised by <a href="https://caorui.space/" target="_blank" rel="noopener">Prof. Rui Cao</a>
-              at the <a href="https://caorui.space/team/" target="_blank" rel="noopener">RUI Lab</a>.
-              Before that, I received an M.Eng. in Structural Engineering from the
-              <a href="https://www.iem.net.cn/" target="_blank" rel="noopener">Institute of Engineering Mechanics, China Earthquake Administration</a>,
-              advised by <a href="https://www.iem.ac.cn/kydw/infopic?id=1743&amp;meta_title=%E7%A0%94%E7%A9%B6%E5%91%98" target="_blank" rel="noopener">Prof. Xuchuan Lin</a>,
-              and a B.E. in Civil Engineering from
-              <a href="https://en.bjtu.edu.cn/index.htm" target="_blank" rel="noopener">Beijing Jiaotong University</a>.
-            </p>
-            <p>
-              <strong>Research Interests:</strong> Multi-agent systems, disaster simulation, and crowd dynamics.
-            </p>
-            <p>
-              <strong>Research Question:</strong> How can we develop generalizable, verifiable simulations and effectively integrate AI to enable prediction, optimization, and decision-making?
-            </p>
+    <main id="main-content">
+      <section class="profile" id="about" aria-labelledby="profile-title">
+        <div class="profile-intro">
+          <p class="eyebrow">Urban Governance and Design · HKUST(GZ)</p>
+          <h1 id="profile-title">Chun Song <span lang="zh-CN">宋春</span></h1>
+          <p class="profile-focus">Verifiable simulation for cities, crowds, and disasters.</p>
+          <div class="profile-links">
+            <a class="button-link" href="#research">Explore research</a>
+            <a href="mailto:csong945@connect.hkust-gz.edu.cn">Email</a>
+            <a href="https://scholar.google.com/citations?user=EUfFT6oAAAAJ&amp;hl=zh-CN&amp;oi=sra" target="_blank" rel="noopener" aria-label="Google Scholar profile">Google Scholar</a>
+            <a href="https://github.com/Shyr0796" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://hk.linkedin.com/in/chun-song-52a032318" target="_blank" rel="noopener">LinkedIn</a>
           </div>
         </div>
-      </header>
 
-      <section aria-labelledby="news-title">
+        <figure class="profile-side">
+          <img
+            class="profile-photo"
+            src="assets/chun-song-profile.jpg"
+            alt="Portrait of Chun Song"
+            width="606"
+            height="792"
+          />
+        </figure>
+
+        <div class="bio">
+          <p>
+            I am a fully funded Ph.D. student in Urban Governance and Design at
+            <a href="https://www.hkust-gz.edu.cn/" target="_blank" rel="noopener">The Hong Kong University of Science and Technology (Guangzhou)</a>
+            since Fall 2025, advised by <a href="https://caorui.space/" target="_blank" rel="noopener">Prof. Rui Cao</a>
+            at the <a href="https://caorui.space/team/" target="_blank" rel="noopener">RUI Lab</a>.
+            Before that, I received an M.Eng. in Structural Engineering from the
+            <a href="https://www.iem.net.cn/" target="_blank" rel="noopener">Institute of Engineering Mechanics, China Earthquake Administration</a>,
+            advised by <a href="https://www.iem.ac.cn/kydw/infopic?id=1743&amp;meta_title=%E7%A0%94%E7%A9%B6%E5%91%98" target="_blank" rel="noopener">Prof. Xuchuan Lin</a>,
+            and a B.E. in Civil Engineering from
+            <a href="https://en.bjtu.edu.cn/index.htm" target="_blank" rel="noopener">Beijing Jiaotong University</a>.
+          </p>
+          <p>
+            <strong>Research Interests:</strong> Multi-agent systems, disaster simulation, and crowd dynamics.
+          </p>
+          <p>
+            <strong>Research Question:</strong> How can we develop generalizable, verifiable simulations and effectively integrate AI to enable prediction, optimization, and decision-making?
+          </p>
+        </div>
+      </section>
+
+      <section id="research" class="site-section research" aria-labelledby="research-title">
+        <header class="research-header">
+          <h2 id="research-title">Research</h2>
+          <nav aria-label="Research sections">
+            <a href="#publications">Publications</a>
+            <a href="#notes">Notes &amp; Commentary</a>
+          </nav>
+        </header>
+        <section id="publications" class="publications" aria-labelledby="publications-title">
+          <div class="section-title">
+            <h3 id="publications-title">Publications</h3>
+            <p><sup>†</sup> corresponding author</p>
+          </div>
+
+          <div class="publication-grid">
+            <article class="publication">
+              <div class="publication-media">
+                <img
+                  class="publication-image"
+                  src="assets/cities-urban-village-livability-framework.png"
+                  alt="Human-centric evaluation framework for assessing the livability of urban villages"
+                  width="1917"
+                  height="1066"
+                  loading="lazy"
+                />
+              </div>
+              <div class="publication-copy">
+                <h4>Unveiling inequalities in forgotten enclaves: A geospatial–streetscape integrated framework for assessing urban village livability</h4>
+                <p>Zhijie Zhou, <u>Chun Song</u>, Rui Cao<sup>†</sup></p>
+                <p><a href="https://www.sciencedirect.com/science/article/pii/S0264275126007924" target="_blank" rel="noopener"><em>Cities</em></a>, 179 (2026), Article 107560.</p>
+                <p class="paper-links">
+                  <a href="https://www.sciencedirect.com/science/article/pii/S0264275126007924" target="_blank" rel="noopener">paper</a>
+                  <a href="https://doi.org/10.1016/j.cities.2026.107560" target="_blank" rel="noopener">DOI</a>
+                </p>
+              </div>
+            </article>
+
+            <article class="publication">
+              <div class="publication-media">
+                <img
+                  class="publication-image"
+                  src="assets/ceus-road-network-optimization-framework.png"
+                  alt="Framework for simulation-based road network optimization and crowd evacuation"
+                  width="1501"
+                  height="1255"
+                  loading="lazy"
+                />
+              </div>
+              <div class="publication-copy">
+                <h4>A Novel Simulation-Based Approach to Optimizing Road Networks for Disaster Evacuation in Dense Urban Informal Settlements</h4>
+                <p><u>Chun Song</u>, Zhijie Zhou, Rui Cao<sup>†</sup></p>
+                <p><a href="https://www.sciencedirect.com/science/article/pii/S0198971526001122" target="_blank" rel="noopener"><em>Computers, Environment and Urban Systems</em></a>, 131 (2027), Article 102510.</p>
+                <p class="paper-links">
+                  <a href="https://www.sciencedirect.com/science/article/pii/S0198971526001122" target="_blank" rel="noopener">paper</a>
+                  <a href="https://doi.org/10.1016/j.compenvurbsys.2026.102510" target="_blank" rel="noopener">DOI</a>
+                  <a href="https://github.com/rui-research/roadnet-evac-opt" target="_blank" rel="noopener">code</a>
+                  <a href="https://github.com/Shyr0796/reference/blob/main/posters/SCIISummit-2026_CEUS-poster.png" target="_blank" rel="noopener">poster</a>
+                </p>
+              </div>
+            </article>
+
+            <article class="publication">
+              <div class="publication-media">
+                <img
+                  class="publication-image"
+                  src="assets/ress-density-hazard-framework.png"
+                  alt="Framework for coupled density-hazard evacuation navigation"
+                  width="1264"
+                  height="859"
+                  loading="lazy"
+                />
+              </div>
+              <div class="publication-copy">
+                <h4>Coupled Density-Hazard Navigation for Evacuation Reliability in Dense Urban Informal Settlements</h4>
+                <p><u>Chun Song</u>, Xuchuan Lin, Rui Cao<sup>†</sup></p>
+                <p><a href="https://www.sciencedirect.com/journal/reliability-engineering-and-system-safety" target="_blank" rel="noopener"><em>Reliability Engineering &amp; System Safety</em></a>, 2026.</p>
+                <p class="paper-links">
+                  <a href="https://doi.org/10.1016/j.ress.2026.113181" target="_blank" rel="noopener">paper</a>
+                  <a href="https://github.com/Emergent-Balance-Lab/density-hazard-navigation" target="_blank" rel="noopener">code</a>
+                  <a href="https://github.com/Shyr0796/reference/blob/main/posters/ICUSI-2026_RESS-poster.png" target="_blank" rel="noopener">poster</a>
+                </p>
+              </div>
+            </article>
+
+            <article class="publication publication-text-only">
+              <div class="publication-copy">
+                <h4>Method for rapidly simulating the fire spread of high-rise buildings based on three-dimensional cellular automata</h4>
+                <p lang="zh-CN">基于三维元胞自动机的高层火灾蔓延过程快速模拟方法</p>
+                <p>Qi Wang, Xuchuan Lin<sup>†</sup>, Jiangrong Zhong, <u>Chun Song</u>, Yiteng Cui</p>
+                <p><a href="https://cjournal.hep.com.cn/1004-4574/CN/10.13577/j.jnd.2026.0101" target="_blank" rel="noopener"><em>Journal of Natural Disasters</em></a>, 35(1) (2026), 1–10. (in Chinese).</p>
+                <p class="paper-links">
+                  <a href="https://cjournal.hep.com.cn/1004-4574/CN/10.13577/j.jnd.2026.0101" target="_blank" rel="noopener">paper</a>
+                  <a href="https://doi.org/10.13577/j.jnd.2026.0101" target="_blank" rel="noopener">DOI</a>
+                </p>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <section id="notes" class="notes-panel" aria-labelledby="notes-title">
+          <h3 id="notes-title">Notes &amp; Commentary</h3>
+          <p>Research reflections, commentary, and working notes.</p>
+          <p class="notes-status">No notes published yet.</p>
+        </section>
+      </section>
+
+      <section id="news" class="site-section" aria-labelledby="news-title">
         <h2 id="news-title">News</h2>
         <ul class="news-list">
           <li>
@@ -131,97 +255,7 @@
         </ul>
       </section>
 
-      <section aria-labelledby="publications-title">
-        <div class="section-title">
-          <h2 id="publications-title">Publications</h2>
-          <p><sup>†</sup> corresponding author</p>
-        </div>
-
-        <article class="publication">
-          <div class="publication-media publication-media-featured">
-            <img
-              class="publication-image publication-image-contain"
-              src="assets/cities-urban-village-livability-framework.png"
-              alt="Human-centric evaluation framework for assessing the livability of urban villages"
-              width="1917"
-              height="1066"
-              loading="lazy"
-            />
-          </div>
-          <div class="publication-copy">
-            <h3>Unveiling inequalities in forgotten enclaves: A geospatial–streetscape integrated framework for assessing urban village livability</h3>
-            <p>Zhijie Zhou, <u>Chun Song</u>, Rui Cao<sup>†</sup></p>
-            <p><a href="https://www.sciencedirect.com/science/article/pii/S0264275126007924" target="_blank" rel="noopener"><em>Cities</em></a>, 179 (2026), Article 107560.</p>
-            <p class="paper-links">
-              <a href="https://www.sciencedirect.com/science/article/pii/S0264275126007924" target="_blank" rel="noopener">paper</a> |
-              <a href="https://doi.org/10.1016/j.cities.2026.107560" target="_blank" rel="noopener">DOI</a>
-            </p>
-          </div>
-        </article>
-
-        <article class="publication">
-          <div class="publication-media publication-media-featured">
-            <img
-              class="publication-image publication-image-contain"
-              src="assets/ceus-road-network-optimization-framework.png"
-              alt="Framework for simulation-based road network optimization and crowd evacuation"
-              width="1501"
-              height="1255"
-              loading="lazy"
-            />
-          </div>
-          <div class="publication-copy">
-            <h3>A Novel Simulation-Based Approach to Optimizing Road Networks for Disaster Evacuation in Dense Urban Informal Settlements</h3>
-            <p><u>Chun Song</u>, Zhijie Zhou, Rui Cao<sup>†</sup></p>
-            <p><a href="https://www.sciencedirect.com/science/article/pii/S0198971526001122" target="_blank" rel="noopener"><em>Computers, Environment and Urban Systems</em></a>, 131 (2027), Article 102510.</p>
-            <p class="paper-links">
-              <a href="https://www.sciencedirect.com/science/article/pii/S0198971526001122" target="_blank" rel="noopener">paper</a> |
-              <a href="https://doi.org/10.1016/j.compenvurbsys.2026.102510" target="_blank" rel="noopener">DOI</a> |
-              <a href="https://github.com/rui-research/roadnet-evac-opt" target="_blank" rel="noopener">code</a> |
-              <a href="https://github.com/Shyr0796/reference/blob/main/posters/SCIISummit-2026_CEUS-poster.png" target="_blank" rel="noopener">poster</a>
-            </p>
-          </div>
-        </article>
-
-        <article class="publication">
-          <div class="publication-media publication-media-featured">
-            <img
-              class="publication-image publication-image-contain"
-              src="assets/ress-density-hazard-framework.png"
-              alt="Framework for coupled density-hazard evacuation navigation"
-              width="1264"
-              height="859"
-              loading="lazy"
-            />
-          </div>
-          <div class="publication-copy">
-            <h3>Coupled Density-Hazard Navigation for Evacuation Reliability in Dense Urban Informal Settlements</h3>
-            <p><u>Chun Song</u>, Xuchuan Lin, Rui Cao<sup>†</sup></p>
-            <p><a href="https://www.sciencedirect.com/journal/reliability-engineering-and-system-safety" target="_blank" rel="noopener"><em>Reliability Engineering &amp; System Safety</em></a>, 2026.</p>
-            <p class="paper-links">
-              <a href="https://doi.org/10.1016/j.ress.2026.113181" target="_blank" rel="noopener">paper</a> |
-              <a href="https://github.com/Emergent-Balance-Lab/density-hazard-navigation" target="_blank" rel="noopener">code</a> |
-              <a href="https://github.com/Shyr0796/reference/blob/main/posters/ICUSI-2026_RESS-poster.png" target="_blank" rel="noopener">poster</a>
-            </p>
-          </div>
-        </article>
-
-        <article class="publication publication-text-only">
-          <div class="publication-copy">
-            <h3>Method for rapidly simulating the fire spread of high-rise buildings based on three-dimensional cellular automata</h3>
-            <p lang="zh-CN">基于三维元胞自动机的高层火灾蔓延过程快速模拟方法</p>
-            <p>Qi Wang, Xuchuan Lin<sup>†</sup>, Jiangrong Zhong, <u>Chun Song</u>, Yiteng Cui</p>
-            <p><a href="https://cjournal.hep.com.cn/1004-4574/CN/10.13577/j.jnd.2026.0101" target="_blank" rel="noopener"><em>Journal of Natural Disasters</em></a>, 35(1) (2026), 1–10. (in Chinese).</p>
-            <p class="paper-links">
-              <a href="https://cjournal.hep.com.cn/1004-4574/CN/10.13577/j.jnd.2026.0101" target="_blank" rel="noopener">paper</a> |
-              <a href="https://doi.org/10.13577/j.jnd.2026.0101" target="_blank" rel="noopener">DOI</a>
-            </p>
-          </div>
-        </article>
-
-      </section>
-
-      <section aria-labelledby="honors-title">
+      <section class="site-section" aria-labelledby="honors-title">
         <h2 id="honors-title">Selected Honors</h2>
         <ul class="honors-list">
           <li>
@@ -249,7 +283,7 @@
       </section>
     </main>
 
-    <footer>
+    <footer class="site-footer">
       <p>Last updated: October 2026.</p>
     </footer>
   </body>
