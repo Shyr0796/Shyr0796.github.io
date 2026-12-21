@@ -275,7 +275,13 @@ p {
 }
 
 .publication-media {
+  width: 100%;
+  min-height: 0;
+  contain: size;
   display: grid;
+  flex: none;
+  grid-template-rows: minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr);
   aspect-ratio: 16 / 10;
   padding: 0.85rem;
   place-items: center;
@@ -310,6 +316,51 @@ p {
 
 .publication .paper-links {
   margin-top: 0.75rem;
+}
+
+/* Project links on publication cards */
+.publication:not(.publication-text-only) {
+  scroll-margin-top: 6rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.publication:not(.publication-text-only) .publication-copy {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.publication:not(.publication-text-only) .paper-links {
+  margin-top: auto;
+  padding-top: 1rem;
+  min-height: 3.15rem;
+}
+
+a.publication-media {
+  outline-offset: -4px;
+}
+
+a.publication-media:hover {
+  box-shadow: inset 0 0 0 2px var(--accent-wash);
+}
+
+.paper-links .project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.34rem 0.72rem;
+  border-radius: 0.35rem;
+  color: var(--green);
+  background: #e7ede4;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.project-link:hover,
+.project-link:focus-visible {
+  background: var(--green);
+  color: var(--surface);
 }
 
 .paper-links a::first-letter {
